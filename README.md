@@ -1,6 +1,6 @@
 # Infrastructure Monitoring
 
-Prometheus + Grafana observability stack with Node Exporter and AlertManager — monitors the Migration Arc app with Slack and email alerts, deployable locally and on AWS.
+Prometheus + Grafana observability stack with Node Exporter and AlertManager - monitors the Migration Arc app with Slack and email alerts, deployable locally and on AWS.
 
 ---
 
@@ -8,7 +8,7 @@ Prometheus + Grafana observability stack with Node Exporter and AlertManager —
 
 This project builds a production-style monitoring layer that sits on top of the [Migration Arc](https://github.com/imrajankumar95/the-migration-arc) deployment. It collects system and application metrics, visualizes them in Grafana dashboards, and fires alerts through Slack and email when thresholds are breached.
 
-The same Docker Compose stack runs locally and on an AWS cloud VM — giving real parity between dev and production monitoring environments.
+The same Docker Compose stack runs locally and on an AWS cloud VM - giving real parity between dev and production monitoring environments.
 
 ---
 
@@ -60,12 +60,12 @@ The same Docker Compose stack runs locally and on an AWS cloud VM — giving rea
 
 ## Features
 
-- **System metrics** — CPU, memory, disk I/O, network throughput via Node Exporter
-- **Pre-built Grafana dashboards** — visualize Migration Arc app health at a glance
-- **AlertManager rules** — fire alerts when CPU > 80%, memory > 90%, or service goes down
-- **Slack integration** — real-time alert messages to a dedicated ops channel
-- **Email fallback** — SMTP alerts for escalation or offline notification
-- **Cloud-ready** — same Docker Compose stack deploys to AWS EC2 with no changes
+- **System metrics** - CPU, memory, disk I/O, network throughput via Node Exporter
+- **Pre-built Grafana dashboards** - visualize Migration Arc app health at a glance
+- **AlertManager rules** - fire alerts when CPU > 80%, memory > 90%, or service goes down
+- **Slack integration** - real-time alert messages to a dedicated ops channel
+- **Email fallback** - SMTP alerts for escalation or offline notification
+- **Cloud-ready** - same Docker Compose stack deploys to AWS EC2 with no changes
 
 ---
 
@@ -145,7 +145,7 @@ ssh ec2-user@<your-ec2-ip> "cd infrastructure-monitoring && docker compose up -d
 
 ## Related Projects
 
-- **[the-migration-arc](https://github.com/imrajankumar95/the-migration-arc)** — The app this monitoring stack observes: Docker → AWS ECR → ECS → EKS pipeline provisioned with Terraform.
+- **[the-migration-arc](https://github.com/imrajankumar95/the-migration-arc)** - The app this monitoring stack observes: Docker → AWS ECR → ECS → EKS pipeline provisioned with Terraform.
 
 ---
 
